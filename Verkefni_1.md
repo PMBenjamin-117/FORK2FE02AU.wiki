@@ -1,7 +1,10 @@
 ## User Stories
-     * As to
-     * 
+     * As to : 
+     * I want : 
+     * So that : 
 
 ## User Flow
+     * User Flow : 
 
 ## Wireframes
+     * Wireframes : 
