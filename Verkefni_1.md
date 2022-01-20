@@ -12,5 +12,4 @@
 
 
 ## Wireframes
-     * Wireframes
-        ![Main page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Main_Page.drawio%20(1).png)
+![Main page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Main_Page.drawio%20(1).png)
