@@ -9,7 +9,7 @@
      * Tungumál á vefsíða : HTML , CSS , MySQL , PHP , Javascript , Vue.js , (maybe more)
 
 ## User Flow
-
+![User flow](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/User_Flow.drawio.png)
 
 ## Wireframes
 ![Main page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Main_Page.drawio.png)
