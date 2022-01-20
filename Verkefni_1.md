@@ -13,3 +13,13 @@
 
 ## Wireframes
 ![Main page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Main_Page.drawio.png)
+![Menu Bar](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Menu_Bar.drawio.png)
+
+![Location Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Location_Page.drawio.png)
+![Link Location Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Link_Location_Page.drawio.png)
+
+![Knowledge Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Knowledge_Page.drawio.png)
+![Link Knowledge Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Link_Knowledge_Page.drawio.png)
+
+![Blog Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Blog_Page.drawio.png)
+![]()
