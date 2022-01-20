@@ -22,4 +22,4 @@
 ![Link Knowledge Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Link_Knowledge_Page.drawio.png)
 
 ![Blog Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Blog_Page.drawio.png)
-![]()
+![Create Blog Page](https://github.com/PMBenjamin-117/VEFTH2VTH05DU/blob/main/Create_Blog_Page.drawio.png)
